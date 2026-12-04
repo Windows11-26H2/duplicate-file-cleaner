@@ -32,7 +32,7 @@
 
 不想折腾命令行，直接用安装包：
 
-**[⬇ 下载 重复文件清理器_1.0.0_安装包.exe](https://github.com/Windows11-26H2/duplicate-file-cleaner/releases/latest)**（约 1.2 MB）
+**[⬇ 下载 DuplicateFileCleaner_Setup_v1.0.0.exe](https://github.com/Windows11-26H2/duplicate-file-cleaner/releases/latest)**（约 1.2 MB）
 
 安装包做的事：
 

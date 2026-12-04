@@ -17,7 +17,7 @@ Unicode true
 !define SHELLKEY     "DuplicateFileCleaner"
 
 Name "${APPNAME} ${APPVER}"
-OutFile "重复文件清理器_${APPVER}_安装包.exe"
+OutFile "DuplicateFileCleaner_Setup_v${APPVER}.exe"
 InstallDir "$PROGRAMFILES64\DuplicateFileCleaner"
 InstallDirRegKey HKLM "${REGKEY}" "InstallDir"
 RequestExecutionLevel admin
