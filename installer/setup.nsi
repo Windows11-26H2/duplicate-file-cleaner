@@ -32,7 +32,7 @@ VIAddVersionKey /LANG=2052 "FileVersion"      "${APPVER}"
 VIAddVersionKey /LANG=2052 "ProductVersion"   "${APPVER}"
 VIAddVersionKey /LANG=2052 "CompanyName"      "${PUBLISHER}"
 VIAddVersionKey /LANG=2052 "LegalCopyright"   "MIT License"
-VIAddVersionKey /LANG=2052 "OriginalFilename" "重复文件清理器_${APPVER}_安装包.exe"
+VIAddVersionKey /LANG=2052 "OriginalFilename" "DuplicateFileCleaner_Setup_v${APPVER}.exe"
 
 !define MUI_ICON   "icon.ico"
 !define MUI_UNICON "icon.ico"
